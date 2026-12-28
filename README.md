@@ -1,6 +1,23 @@
 # Learn Norwegian — QA, SEO and Learning Upgrade
 
-This is a static GitHub Pages site for practising Norwegian Bokmål. It includes sentence practice, optional browser speech features, useful phrases, a beginner guide, a pronunciation guide, a local vocabulary flashcard/quiz learning centre, and optional weather information.
+Learn Norwegian is a free, static GitHub Pages companion for English-speaking beginners studying Norwegian Bokmål. Created and maintained by Mallarapu Yaswanth, it includes sentence practice, a beginner guide, phrasebook, pronunciation notes for æ/ø/å, flashcards, quizzes and practical topic guides. It does not require an account.
+
+## Project identity
+
+- **Project:** Learn Norwegian — Bokmål Practice
+- **Creator / maintainer:** Mallarapu Yaswanth
+- **GitHub profile:** https://github.com/MYG-1107
+- **Live website:** https://myg-1107.github.io/Learn-Norwegian/
+- **Source repository:** https://github.com/MYG-1107/Learn-Norwegian
+- **Maintainer portfolio:** https://mallarapuyaswanth.me/
+
+The app teaches written Norwegian Bokmål through English-language explanations. Bokmål and Nynorsk are Norway's two equal official written standards; spoken Norwegian varies by region. The app does not claim official endorsement or pronunciation scoring.
+
+## Learning content and AI-readable index
+
+- Four focused topic guides cover numbers, weekdays, directions/transport and café conversations.
+- `llms.txt` provides a concise index of the main learning pages and product limitations.
+- `AI-SEO-STRATEGY.md` documents query fan-outs, structured data, crawler policy, internal links, entity consistency, community outreach, listicle pitches and press-release templates.
 
 ## Deployment
 
