@@ -18,16 +18,137 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Learn Norwegian",
-    "url": "https://myg-1107.github.io/Learn-Norwegian/",
-    "applicationCategory": "EducationalApplication",
-    "operatingSystem": "Any modern web browser",
-    "inLanguage": "en",
-    "description": "A free browser-based Norwegian Bokmål practice tool with beginner learning resources, vocabulary flashcards, quizzes, voice input and pronunciation playback."
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://myg-1107.github.io/Learn-Norwegian/#website",
+      "url": "https://myg-1107.github.io/Learn-Norwegian/",
+      "name": "Learn Norwegian",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://mallarapuyaswanth.me/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mallarapuyaswanth.me/#person",
+      "name": "Mallarapu Yaswanth",
+      "url": "https://mallarapuyaswanth.me/",
+      "sameAs": [
+        "https://github.com/MYG-1107",
+        "https://github.com/MYG-1107/Learn-Norwegian"
+      ]
+    },
+    {
+      "@type": [
+        "WebApplication",
+        "LearningResource"
+      ],
+      "@id": "https://myg-1107.github.io/Learn-Norwegian/#app",
+      "name": "Learn Norwegian — Bokmål Practice",
+      "url": "https://myg-1107.github.io/Learn-Norwegian/",
+      "mainEntityOfPage": "https://myg-1107.github.io/Learn-Norwegian/",
+      "description": "A free, browser-based English-led Norwegian Bokmål learning companion with beginner guides, phrasebook, flashcards, quizzes, sentence translation and optional browser speech tools.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any modern web browser",
+      "browserRequirements": "JavaScript enabled for interactive practice; core learning text is available as HTML.",
+      "inLanguage": [
+        "en",
+        "nb"
+      ],
+      "isAccessibleForFree": true,
+      "educationalLevel": "Beginner",
+      "learningResourceType": [
+        "Language learning companion",
+        "Practice tool",
+        "Reference guide"
+      ],
+      "creator": {
+        "@id": "https://mallarapuyaswanth.me/#person"
+      },
+      "isPartOf": {
+        "@id": "https://myg-1107.github.io/Learn-Norwegian/#website"
+      },
+      "featureList": [
+        "English-to-Norwegian Bokmål sentence translation through an external translation service",
+        "Vocabulary flashcards and multiple-choice quizzes",
+        "Everyday phrasebook and beginner grammar guide",
+        "Pronunciation examples with optional browser text-to-speech",
+        "Optional microphone-based speech recognition where supported",
+        "Browser-local learning progress without an account"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://myg-1107.github.io/Learn-Norwegian/#faq",
+      "url": "https://myg-1107.github.io/Learn-Norwegian/#faq-heading",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this Norwegian learning website free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The lessons, phrasebook, vocabulary cards and quiz on this site are free to use. The translation and live weather features depend on external services and an internet connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should a beginner learn Bokmål or Nynorsk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This website focuses on Bokmål, one of Norway's two equal official written standards. It is a practical starting point for everyday written Norwegian, but learners may also encounter Nynorsk and regional spoken dialects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I learn Norwegian without a microphone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can type sentences, read the guides, browse the phrasebook, use flashcards and take quizzes without a microphone. Speech recognition is optional and browser-dependent; spoken output uses voices available on the device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the website save my progress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Flashcard and quiz progress, plus up to eight recent translations, are saved in browser storage on the current device. They are not synced to an account or cloud. Sentence text is sent to the external translation service, so do not enter passwords or sensitive information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this website assess my Norwegian pronunciation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The microphone feature recognises spoken input where the browser supports it, and text-to-speech reads text aloud using available device voices. The website does not score pronunciation or provide a fluency assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will this website make me fluent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No single website can guarantee fluency. Use these tools for short daily practice alongside listening, reading, conversations, feedback and a structured course matched to your goals."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://myg-1107.github.io/Learn-Norwegian/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Learn Norwegian",
+          "item": "https://myg-1107.github.io/Learn-Norwegian/"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -54,7 +175,7 @@
         <div class="hero-copy">
           <p class="eyebrow">A practical, beginner-friendly study companion</p>
           <h1>Learn Norwegian online, one useful sentence at a time</h1>
-          <p class="lede">Build confidence in Norwegian Bokmål with everyday phrases, vocabulary flashcards, short quizzes and speech practice. Start with English and practise at your own pace.</p>
+          <p class="lede">Build confidence in Norwegian Bokmål with everyday phrases, vocabulary flashcards, short quizzes, optional microphone input and browser voice playback. Start with English and practise at your own pace.</p>
           <div class="hero-actions"><a class="button button-primary" href="learning-centre.html">Start a 5-minute lesson</a><a class="button button-secondary" href="norwegian-beginners.html">Read the beginner guide</a></div>
           <p class="muted small">Free to use. No account required. Your learning progress stays in this browser.</p>
         </div>
@@ -62,7 +183,7 @@
           <p class="eyebrow">Your learning toolkit</p>
           <div class="summary-row"><span class="summary-icon" aria-hidden="true">Aa</span><div><strong>Useful vocabulary</strong><span>Flashcards you can review</span></div></div>
           <div class="summary-row"><span class="summary-icon" aria-hidden="true">✓</span><div><strong>Quick knowledge checks</strong><span>Short quizzes with feedback</span></div></div>
-          <div class="summary-row"><span class="summary-icon" aria-hidden="true">♫</span><div><strong>Listen and repeat</strong><span>Browser-based pronunciation</span></div></div>
+          <div class="summary-row"><span class="summary-icon" aria-hidden="true">♫</span><div><strong>Voice input and playback</strong><span>Optional browser speech tools</span></div></div>
           <div class="summary-row"><span class="summary-icon" aria-hidden="true">↗</span><div><strong>Track your practice</strong><span>Private, device-local progress</span></div></div>
         </aside>
       </div>
@@ -70,10 +191,21 @@
 
     <section class="section container" aria-labelledby="start-heading">
       <div class="section-heading"><div><p class="eyebrow">Choose your next step</p><h2 id="start-heading">Learn Norwegian in a way that fits your day</h2></div><p>Use a guided lesson when you have five minutes, or look up a phrase when you need it.</p></div>
+      <p>Learn Norwegian is a free, browser-based companion for people starting Norwegian Bokmål through English. It combines sentence translation, beginner explanations, everyday phrase lists, vocabulary flashcards, short quizzes and optional voice tools. No account is needed, and study progress is saved on the device instead of a learner profile or cloud account.</p>
       <div class="card-grid three-up">
         <article class="card feature-card"><div class="feature-mark" aria-hidden="true">01</div><h3><a href="norwegian-beginners.html">Norwegian for beginners</a></h3><p>Learn basic sentence order, common words, noun forms and a simple plan for your first week.</p><a class="text-link" href="norwegian-beginners.html">Open the beginner guide <span aria-hidden="true">→</span></a></article>
         <article class="card feature-card"><div class="feature-mark" aria-hidden="true">02</div><h3><a href="learning-centre.html">Vocabulary flashcards and quizzes</a></h3><p>Review everyday words, mark words you know, and check recall with a short multiple-choice quiz.</p><a class="text-link" href="learning-centre.html">Practise vocabulary <span aria-hidden="true">→</span></a></article>
         <article class="card feature-card"><div class="feature-mark" aria-hidden="true">03</div><h3><a href="norwegian-phrases.html">Everyday Norwegian phrases</a></h3><p>Find useful expressions for greetings, cafés, transport, shopping and polite conversation.</p><a class="text-link" href="norwegian-phrases.html">Browse the phrasebook <span aria-hidden="true">→</span></a></article>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="topic-guides-heading">
+      <div class="section-heading"><div><p class="eyebrow">Learn by everyday topic</p><h2 id="topic-guides-heading">Build practical Norwegian vocabulary</h2></div><p>Short topic guides help you practise the words and phrases you are most likely to need first.</p></div>
+      <div class="card-grid three-up">
+        <article class="card feature-card"><h3><a href="norwegian-numbers.html">Norwegian numbers</a></h3><p>Count from zero to one hundred and practise prices, ages and quantities.</p></article>
+        <article class="card feature-card"><h3><a href="norwegian-weekdays.html">Days and weekdays</a></h3><p>Learn the days of the week and useful time expressions.</p></article>
+        <article class="card feature-card"><h3><a href="norwegian-directions.html">Directions and transport</a></h3><p>Ask where places are and understand simple travel directions.</p></article>
+        <article class="card feature-card"><h3><a href="norwegian-cafe.html">Café conversations</a></h3><p>Order a drink, ask about the menu and pay politely.</p></article>
       </div>
     </section>
 
@@ -112,9 +244,9 @@
     <section class="section container" aria-labelledby="weather-heading">
       <div class="section-heading"><div><p class="eyebrow">A little local context</p><h2 id="weather-heading">Weather in Norway</h2></div><p>Current modelled conditions for Oslo and Bergen. This optional section needs an internet connection.</p></div>
       <div id="weather-error" class="notice notice-warning" hidden></div>
-      <div class="weather-grid">
-        <article id="oslo-weather" class="card weather-card"><div class="weather-icon" data-weather-icon aria-hidden="true">☁</div><div><h3>Oslo</h3><p class="weather-temp" data-weather-temp>—</p><p data-weather-description>Loading weather…</p><p class="weather-meta" data-weather-meta>—</p><p class="small muted" data-weather-updated></p></div></article>
-        <article id="bergen-weather" class="card weather-card"><div class="weather-icon" data-weather-icon aria-hidden="true">☁</div><div><h3>Bergen</h3><p class="weather-temp" data-weather-temp>—</p><p data-weather-description>Loading weather…</p><p class="weather-meta" data-weather-meta>—</p><p class="small muted" data-weather-updated></p></div></article>
+      <div class="weather-grid" data-nosnippet>
+        <article id="oslo-weather" class="card weather-card"><div class="weather-icon" data-weather-icon aria-hidden="true">☁</div><div><h3>Oslo</h3><p class="weather-temp" data-weather-temp>—</p><p data-weather-description>Weather data loads when connected.</p><p class="weather-meta" data-weather-meta>—</p><p class="small muted" data-weather-updated></p></div></article>
+        <article id="bergen-weather" class="card weather-card"><div class="weather-icon" data-weather-icon aria-hidden="true">☁</div><div><h3>Bergen</h3><p class="weather-temp" data-weather-temp>—</p><p data-weather-description>Weather data loads when connected.</p><p class="weather-meta" data-weather-meta>—</p><p class="small muted" data-weather-updated></p></div></article>
       </div>
       <p class="small muted attribution">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>. Data may differ from a nearby observation station.</p>
     </section>
@@ -124,8 +256,9 @@
       <div class="faq-list">
         <details><summary>Is this Norwegian learning website free?</summary><p>Yes. The lessons, phrasebook, vocabulary cards and quiz on this site are free to use. The translation and live weather features depend on external services and an internet connection.</p></details>
         <details><summary>Should a beginner learn Bokmål or Nynorsk?</summary><p>This website focuses on Bokmål, one of Norway's two official written standards. It is a practical starting point for everyday written Norwegian, but you may also encounter Nynorsk and regional spoken dialects.</p></details>
-        <details><summary>Can I learn Norwegian without a microphone?</summary><p>Yes. You can type text, study the beginner guide, browse the phrasebook, use flashcards and take quizzes without a microphone. Pronunciation playback depends on available browser voices.</p></details>
-        <details><summary>Does the website save my progress?</summary><p>The vocabulary and quiz progress is stored in your browser on the device you use. There is no account-based cloud sync in this version. Clearing browser storage removes local progress.</p></details>
+        <details><summary>Can I learn Norwegian without a microphone?</summary><p>Yes. You can type sentences, read the guides, browse the phrasebook, use flashcards and take quizzes without a microphone. Speech recognition is optional and browser-dependent; spoken output uses voices available on the device.</p></details>
+        <details><summary>Does the website save my progress?</summary><p>Flashcard and quiz progress, plus up to eight recent translations, are saved in browser storage on the current device. They are not synced to an account or cloud. Sentence text is sent to the external translation service, so do not enter passwords or sensitive information.</p></details>
+        <details><summary>Does this website assess my Norwegian pronunciation?</summary><p>No. The microphone feature recognises spoken input where the browser supports it, and text-to-speech reads text aloud using available device voices. The website does not score pronunciation or provide a fluency assessment.</p></details>
         <details><summary>Will this website make me fluent?</summary><p>No single website can guarantee fluency. Use these tools for short daily practice alongside listening, reading, conversations, feedback and a structured course matched to your goals.</p></details>
       </div>
     </section>
