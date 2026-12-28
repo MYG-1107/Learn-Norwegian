@@ -1,0 +1,37 @@
+# Learn Norwegian
+
+> Free, beginner-friendly English-led learning companion for Norwegian Bokmål. No account is required; browser-local study progress and optional browser speech tools help learners practise at their own pace.
+
+Learn Norwegian is an independent static web app created and maintained by Mallarapu Yaswanth. It is not affiliated with NAV, UDI, the Norwegian government, Språkrådet or a university. The site teaches written Norwegian Bokmål through English explanations and examples; spoken Norwegian varies by region. It does not grade pronunciation or guarantee fluency.
+
+## Main learning pages
+
+- [Practice homepage](https://myg-1107.github.io/Learn-Norwegian/): sentence practice, overview of free features, local progress details and FAQs.
+- [Beginner Guide](https://myg-1107.github.io/Learn-Norwegian/norwegian-beginners.html): basic Bokmål, main-clause word order, noun forms and a seven-day starter plan.
+- [Learning Centre](https://myg-1107.github.io/Learn-Norwegian/learning-centre.html): vocabulary flashcards, five-question quiz and self-tracked progress.
+- [Everyday Phrasebook](https://myg-1107.github.io/Learn-Norwegian/norwegian-phrases.html): greetings, cafés, transport, shopping and polite expressions.
+- [Pronunciation Guide](https://myg-1107.github.io/Learn-Norwegian/norwegian-pronunciation.html): beginner approximations for æ, ø and å, stress, rhythm and browser voice limitations.
+- [Numbers](https://myg-1107.github.io/Learn-Norwegian/norwegian-numbers.html): counting, prices and quantities from zero to one hundred.
+- [Weekdays and Time](https://myg-1107.github.io/Learn-Norwegian/norwegian-weekdays.html): day names and everyday calendar phrases.
+- [Directions and Transport](https://myg-1107.github.io/Learn-Norwegian/norwegian-directions.html): asking for locations, stations, bus stops and tickets.
+- [Café Conversations](https://myg-1107.github.io/Learn-Norwegian/norwegian-cafe.html): ordering drinks and food, asking for a menu and paying.
+- [About the project](https://myg-1107.github.io/Learn-Norwegian/about.html): creator, technical overview and limitations.
+- [Privacy](https://myg-1107.github.io/Learn-Norwegian/privacy.html): information about browser storage and third-party services.
+- [Accessibility](https://myg-1107.github.io/Learn-Norwegian/accessibility.html): keyboard, assistive technology and browser support notes.
+
+## Important implementation facts
+
+- The page content is primarily static HTML and can be read without running the interactive JavaScript.
+- Flashcard, quiz and up to eight recent translation records are stored in the current browser; there is no account or cloud synchronisation.
+- Sentence translation sends the entered text to an external translation endpoint. Do not enter passwords or sensitive content.
+- Microphone input uses browser speech recognition where supported; availability and audio processing depend on the browser/service.
+- Text-to-speech uses a voice available on the device. The voice is not guaranteed to be native, and the app does not score pronunciation.
+- Live Oslo and Bergen weather uses Open-Meteo and requires an internet connection.
+- Some static reading pages can be cached for offline reading after they have been loaded; translation and live weather need an internet connection.
+
+## Source and maintainer
+
+- Maintainer: Mallarapu Yaswanth
+- GitHub profile: https://github.com/MYG-1107
+- Source repository: https://github.com/MYG-1107/Learn-Norwegian
+- Portfolio: https://mallarapuyaswanth.me/
