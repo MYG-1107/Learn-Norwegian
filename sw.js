@@ -1,9 +1,10 @@
 'use strict';
-const CACHE_NAME = 'learn-norwegian-static-v1';
+const CACHE_NAME = 'learn-norwegian-static-v2';
 const BASE = new URL('./', self.location.href);
 const CORE_FILES = [
   '', 'index.html', 'learning-centre.html', 'norwegian-beginners.html',
-  'norwegian-phrases.html', 'norwegian-pronunciation.html', 'about.html',
+  'norwegian-phrases.html', 'norwegian-pronunciation.html', 'norwegian-numbers.html',
+  'norwegian-weekdays.html', 'norwegian-directions.html', 'norwegian-cafe.html', 'about.html',
   'contact-developers.html', 'privacy.html', 'accessibility.html', '404.html',
   'styles.css', 'app.js', 'learning.js', 'pwa.js', 'logo.svg', 'manifest.webmanifest'
 ].map((path) => new URL(path, BASE).toString());
