@@ -78,7 +78,7 @@ Do not describe the maintainer as a certified Norwegian teacher, the site as a u
 Priority communities:
 
 - **r/norsk:** relevant for Norwegian grammar, usage and learner questions. Share a specific educational contribution, such as a carefully checked æ/ø/å guide or a Bokmål/Nynorsk clarification. Its community rules expect a description of why a linked resource helps learners; do not post a bare promotional URL.
-- **r/languagelearning:** use only its designated resource-sharing thread or obtain moderator permission where required. Its rules restrict self-owned content, prohibit some single-language promotion and require the creator relationship to be disclosed. A resource post should ask for critique and include useful content in the post itself.
+- **r/languagelearning:** use the current monthly “Share Your Resources” thread for your own resource. The June 2026 moderation announcement says self-promotion elsewhere requires moderator permission, and the resource thread limits repeat posts about the same product to a six-month interval; disclose that you created the app and include a useful description. Check the newest thread and rules before posting because community rules can change.
 - **GitHub Discussions:** enable Discussions if the repository supports it, then publish version notes, ask for vocabulary corrections and record known browser support limits. Discussions are a support/community surface, not a backlink farm.
 - **DEV Community:** publish a first-person engineering case study about building a static, no-login language practice tool, localStorage boundaries, browser voice support and accessible progressive enhancement. Link the live app only where the link is relevant and label your ownership.
 - **Norwegian learner resource curators:** pitch useful additions to Bnorsk's free resource lists, the University of Bergen's “Learn Norwegian on your own” references where appropriate, University of Oslo online resource pages, and language-learning blogs that accept independent resource suggestions.
@@ -89,7 +89,7 @@ Suggested non-promotional post topics:
 3. A short “what works offline?” note explaining cached reading pages versus internet-dependent translation and weather.
 4. A privacy explainer distinguishing local practice history from text submitted to an external translation provider.
 
-Never create multiple accounts, seed fake recommendations, post the same link repeatedly or write fake testimonials. Community usefulness matters more than link counts.
+Never create multiple accounts, seed fake recommendations, post the same link repeatedly or write fake testimonials. Write community posts in your own voice rather than pasting generic AI-written promotional copy. Community usefulness matters more than link counts.
 
 ## 6. Citation seeds and resource-discovery targets
 
