@@ -214,4 +214,4 @@ https://mallarapuyaswanth.me/
 
 ## Measurement
 
-Record a baseline before judging impact: indexed URLs, impressions, clicks, CTR and average position for the brand and topic queries; referral visits from community/listicle links; engaged sessions and actual use of flashcards/quiz. Review query groups monthly. Compare changes over at least several weeks; no implementation guarantees indexing, rankings or AI citations.
+Record a baseline before judging impact: indexed URLs, impressions, clicks, CTR and average position for the brand and topic queries; referral visits from community/listicle links; engaged sessions and actual use of flashcards/quiz. Review query groups monthly. Compare changes over at least several weeks; no implementation guarantees indexing, rankings or AI citations. Google's June 2026 documentation update says llms.txt is not needed for Google Search and does not improve or harm visibility or rankings; maintain it as an optional curated index for other systems that choose to consume it.
