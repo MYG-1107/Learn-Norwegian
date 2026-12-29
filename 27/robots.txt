@@ -1,0 +1,8 @@
+# Learn Norwegian is hosted at /Learn-Norwegian/ on a shared GitHub Pages hostname.
+# The authoritative crawler policy is the hostname-root file at
+# https://myg-1107.github.io/robots.txt in MYG-1107/MYG-1107.github.io.
+# A robots.txt placed under this project path is not the origin crawler policy.
+User-agent: *
+Allow: /
+
+Sitemap: https://myg-1107.github.io/Learn-Norwegian/sitemap.xml
